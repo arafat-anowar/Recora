@@ -71,21 +71,27 @@ fun AboutScreen() {
             // App Icon & Header
             Box(
                 modifier = Modifier
-                    .size(80.dp)
-                    .clip(CircleShape)
-                    .background(
-                        Brush.radialGradient(
-                            colors = listOf(AccentRed, Color(0xFFB71C1C))
-                        )
-                    ),
+                    .size(84.dp)
+                    .clip(RoundedCornerShape(24.dp))
+                    .background(Color(0xFFE53935)),
                 contentAlignment = Alignment.Center
             ) {
-                Icon(
-                    imageVector = Icons.Rounded.Videocam,
-                    contentDescription = null,
-                    tint = Color.White,
-                    modifier = Modifier.size(44.dp)
-                )
+                Box(modifier = Modifier.size(54.dp), contentAlignment = Alignment.Center) {
+                    // Corner Brackets
+                    Icon(
+                        imageVector = Icons.Rounded.CropFree,
+                        contentDescription = null,
+                        tint = Color(0xFFFFCDD2),
+                        modifier = Modifier.size(54.dp)
+                    )
+                    // Camera
+                    Icon(
+                        imageVector = Icons.Rounded.Videocam,
+                        contentDescription = null,
+                        tint = Color.White,
+                        modifier = Modifier.size(28.dp)
+                    )
+                }
             }
 
             Text(

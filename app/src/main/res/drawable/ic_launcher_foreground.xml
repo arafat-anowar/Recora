@@ -5,34 +5,34 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Top-Left Bracket -->
+    <!-- Top-Left Soft Pink Bracket -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M26,42 V37.5 C26,31.15 31.15,26 37.5,26 H42 V31.5 H37.5 C34.19,31.5 31.5,34.19 31.5,37.5 V42 Z" />
+        android:fillColor="#FFCDD2"
+        android:pathData="M26,40 V35.5 C26,30.25 30.25,26 35.5,26 H40 V31.5 H35.5 C33.29,31.5 31.5,33.29 31.5,35.5 V40 Z" />
 
-    <!-- Top-Right Bracket -->
+    <!-- Top-Right Soft Pink Bracket -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M82,42 V37.5 C82,31.15 76.85,26 70.5,26 H66 V31.5 H70.5 C73.81,31.5 76.5,34.19 76.5,37.5 V42 Z" />
+        android:fillColor="#FFCDD2"
+        android:pathData="M82,40 V35.5 C82,30.25 77.75,26 72.5,26 H68 V31.5 H72.5 C74.71,31.5 76.5,33.29 76.5,35.5 V40 Z" />
 
-    <!-- Bottom-Left Bracket -->
+    <!-- Bottom-Left Soft Pink Bracket -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M26,66 V70.5 C26,76.85 31.15,82 37.5,82 H42 V76.5 H37.5 C34.19,76.5 31.5,73.81 31.5,70.5 V66 Z" />
+        android:fillColor="#FFCDD2"
+        android:pathData="M26,68 V72.5 C26,77.75 30.25,82 35.5,82 H40 V76.5 H35.5 C33.29,76.5 31.5,74.71 31.5,72.5 V68 Z" />
 
-    <!-- Bottom-Right Bracket -->
+    <!-- Bottom-Right Soft Pink Bracket -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M82,66 V70.5 C82,76.85 76.85,82 70.5,82 H66 V76.5 H70.5 C73.81,76.5 76.5,73.81 76.5,70.5 V66 Z" />
+        android:fillColor="#FFCDD2"
+        android:pathData="M82,68 V72.5 C82,77.75 77.75,82 72.5,82 H68 V76.5 H72.5 C74.71,76.5 76.5,74.71 76.5,72.5 V68 Z" />
 
-    <!-- Center Camera Body -->
+    <!-- Center Pure White Camera Body -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M42,48 H58 C60.2,48 62,49.8 62,52 V60 C62,62.2 60.2,64 58,64 H42 C39.8,64 38,62.2 38,60 V52 C38,49.8 39.8,48 42,48 Z" />
+        android:pathData="M42,46 H54 C57.3,46 60,48.7 60,52 V56 C60,59.3 57.3,62 54,62 H42 C38.7,62 36,59.3 36,56 V52 C36,48.7 38.7,46 42,46 Z" />
 
-    <!-- Center Camera Lens -->
+    <!-- Center Pure White Camera Lens -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M64.5,52.4 L72.5,47.2 C73.5,46.5 74.8,47.2 74.8,48.4 V63.6 C74.8,64.8 73.5,65.5 72.5,64.8 L64.5,59.6 Z" />
+        android:pathData="M62.5,50.2 L70.5,45 C71.5,44.3 72.8,45 72.8,46.2 V61.8 C72.8,63 71.5,63.7 70.5,63 L62.5,57.8 Z" />
 
 </vector>
