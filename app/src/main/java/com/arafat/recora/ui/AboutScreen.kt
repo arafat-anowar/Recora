@@ -69,30 +69,13 @@ fun AboutScreen() {
             Spacer(modifier = Modifier.height(12.dp))
 
             // App Icon & Header
-            Box(
+            androidx.compose.foundation.Image(
+                painter = androidx.compose.ui.res.painterResource(id = com.arafat.recora.R.drawable.app_logo),
+                contentDescription = null,
                 modifier = Modifier
                     .size(84.dp)
                     .clip(RoundedCornerShape(24.dp))
-                    .background(Color(0xFFE53935)),
-                contentAlignment = Alignment.Center
-            ) {
-                Box(modifier = Modifier.size(54.dp), contentAlignment = Alignment.Center) {
-                    // Corner Brackets
-                    Icon(
-                        imageVector = Icons.Rounded.CropFree,
-                        contentDescription = null,
-                        tint = Color(0xFFFFCDD2),
-                        modifier = Modifier.size(54.dp)
-                    )
-                    // Camera
-                    Icon(
-                        imageVector = Icons.Rounded.Videocam,
-                        contentDescription = null,
-                        tint = Color.White,
-                        modifier = Modifier.size(28.dp)
-                    )
-                }
-            }
+            )
 
             Text(
                 text = "Recora",
