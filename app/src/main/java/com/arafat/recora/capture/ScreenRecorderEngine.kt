@@ -124,6 +124,7 @@ class ScreenRecorderEngine(
                     setInteger(MediaFormat.KEY_BIT_RATE, targetBitrate)
                     setInteger(MediaFormat.KEY_FRAME_RATE, 60)
                     setInteger(MediaFormat.KEY_I_FRAME_INTERVAL, 1)
+                    setInteger("max-fps-to-encoder", 60)
                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
                         setInteger(MediaFormat.KEY_REPEAT_PREVIOUS_FRAME_AFTER, 20_000) // 50 fps repeat
                     }
