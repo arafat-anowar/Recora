@@ -4,7 +4,30 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+
+    <!-- Top-left bracket -->
     <path
-        android:fillColor="#E53935"
-        android:pathData="M54,54m-24,0a24,24 0 1,0 48,0a24,24 0 1,0 -48,0" />
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,44 C32,37.373 37.373,32 44,32 L46,32 L46,37 L44,37 C40.134,37 37,40.134 37,44 L37,46 L32,46 Z" />
+
+    <!-- Top-right bracket -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,44 L76,46 L71,46 L71,44 C71,40.134 67.866,37 64,37 L62,37 L62,32 L64,32 C70.627,32 76,37.373 76,44 Z" />
+
+    <!-- Bottom-left bracket -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,64 L32,62 L37,62 L37,64 C37,67.866 40.134,71 44,71 L46,71 L46,76 L44,76 C37.373,76 32,70.627 32,64 Z" />
+
+    <!-- Bottom-right bracket -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,64 C76,70.627 70.627,76 64,76 L62,76 L62,71 L64,71 C67.866,71 71,67.866 71,64 L71,62 L76,62 Z" />
+
+    <!-- Video Camera Icon in Center -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,46 C41.239,46 39,48.239 39,51 L39,57 C39,59.761 41.239,62 44,62 L56,62 C58.761,62 61,59.761 61,57 L61,51 C61,48.239 58.761,46 56,46 Z M64,50.2 L71,46 C71.8,45.5 72.8,46.1 72.8,47 L72.8,61 C72.8,61.9 71.8,62.5 71,62 L64,57.8 Z" />
+
 </vector>
