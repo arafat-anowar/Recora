@@ -23,4 +23,4 @@ Read `features.md` and `fix.md` before every task.
 
 ## Progress
 - [x] F01 - [x] F02 - [x] F03 - [x] F04 - [x] F05 - [x] F06
-- [ ] F07 - [ ] F08 - [ ] F09 - [ ] F10 - [ ] F11 - [ ] F12
+- [x] F07 - [ ] F08 - [ ] F09 - [ ] F10 - [ ] F11 - [ ] F12
