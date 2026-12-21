@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Recora</string>
+    <string name="tile_label">Screen recorder</string>
+    <string name="tile_label_recording">Recording…</string>
 </resources>

@@ -8,6 +8,8 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Recora">
+
+        <!-- Launcher About Screen -->
         <activity
             android:name=".ui.MainActivity"
             android:exported="true"
@@ -17,6 +19,30 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Sound & Consent Prompt Activity -->
+        <activity
+            android:name=".ui.PromptActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Recora.Dialog" />
+
+        <!-- Foreground Recording Service -->
+        <service
+            android:name=".service.RecordingService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection|microphone" />
+
+        <!-- Quick Settings Tile Service -->
+        <service
+            android:name=".tile.RecoraTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_tile_record"
+            android:label="@string/tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
     </application>
 
 </manifest>
