@@ -1,4 +1,4 @@
-package com.arafat.recora.ui
+package com.veylco.record.ui
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity

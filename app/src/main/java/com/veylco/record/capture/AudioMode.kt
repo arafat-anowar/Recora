@@ -1,4 +1,4 @@
-package com.arafat.recora.capture
+package com.veylco.record.capture
 
 enum class AudioMode(val id: String, val label: String) {
     NO_SOUND("no_sound", "No sound"),

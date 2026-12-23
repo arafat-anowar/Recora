@@ -14,11 +14,11 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.arafat.recora"
+    namespace = "com.veylco.record"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.arafat.recora"
+        applicationId = "com.veylco.record"
         minSdk = 34
         targetSdk = 35
         versionCode = 1

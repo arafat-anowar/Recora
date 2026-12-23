@@ -4,7 +4,7 @@ Targets: Samsung Galaxy A16 5G and A17 5G. Kotlin, minSdk 34, targetSdk latest s
 Build in this order. One feature = one commit.
 
 ## F01 Project setup
-Gradle project, package `com.arafat.recora`, `.gitignore` (keystore, `*.jks`, `keystore.properties`, `local.properties`, build folders), README.
+Gradle project, package `com.veylco.record`, `.gitignore` (keystore, `*.jks`, `keystore.properties`, `local.properties`, build folders), README.
 **Done when:** debug APK builds.
 
 ## F02 About-only launcher
